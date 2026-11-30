@@ -1,51 +1,76 @@
-Descripción del Proyecto: 
-Encriptador de Texto - Alura Challenges ONE
-Objetivo
+# Encriptador de texto web (HTML, CSS y JavaScript)
 
-El objetivo de este proyecto es desarrollar una aplicación web que permita encriptar y desencriptar textos de manera sencilla y eficiente. Este proyecto forma parte de los desafíos propuestos por Alura Challenges ONE, y está diseñado para mejorar las habilidades de desarrollo web del participante.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Demo-222222?logo=githubpages&logoColor=white)
 
-Funcionalidades
+> Challenge de Oracle Next Education (ONE) - Alura Latam.
 
-Encriptación de Texto: Permite al usuario ingresar un texto y encriptarlo utilizando un algoritmo específico.
-Desencriptación de Texto: Permite al usuario ingresar un texto encriptado y desencriptarlo para obtener el texto original.
-Copiar al Portapapeles: El usuario puede copiar el texto encriptado o desencriptado al portapapeles con un solo clic.
-Validación de Entrada: Solo se permiten letras minúsculas y sin acentos, para asegurar la correcta encriptación y desencriptación del texto.
-Interfaz Adaptativa: La interfaz está diseñada para ser responsiva, adaptándose a diferentes tamaños de pantalla, incluyendo dispositivos móviles y tablets.
-Botón Flotante para Subir: En dispositivos móviles y tablets, se incluye un botón flotante que permite al usuario desplazarse hacia arriba de la página lentamente al hacer clic.
+**Demo en vivo:** [alexandergarciajav.github.io/Encriptador_Javier](https://alexandergarciajav.github.io/Encriptador_Javier/)
 
-Tecnologías Utilizadas
+## Descripción
 
-HTML: Estructura del contenido de la página web.
-CSS: Estilos y diseño de la página web.
-JavaScript: Lógica de encriptación, desencriptación y funcionalidades interactivas.
-Font Awesome: Íconos para redes sociales y el botón flotante.
-Google Fonts: Fuente personalizada para mejorar la apariencia del texto.
+Aplicación web de una sola página que encripta y desencripta texto mediante sustitución de vocales. Funciona completamente en el navegador, sin dependencias ni paso de compilación.
 
-Estructura del Proyecto
+## Funcionalidades
 
-HTML: Define la estructura de la página, incluyendo los contenedores para el texto de entrada, botones de acción, y el área de resultado.
-CSS: Aplica estilos a los elementos de la página, asegurando una apariencia coherente y atractiva en diferentes dispositivos.
-JavaScript: Contiene la lógica para encriptar y desencriptar el texto, así como para manejar eventos como copiar al portapapeles y desplazar la página hacia arriba.
+- Encriptación por sustitución: `e` por `enter`, `i` por `imes`, `a` por `ai`, `o` por `ober` y `u` por `ufat`.
+- Desencriptación con las reglas inversas.
+- Validación de entrada: solo letras minúsculas sin acentos, con mensajes de error temporales.
+- Copiar el resultado al portapapeles con un clic.
+- Botones habilitados o deshabilitados según el contenido del campo.
+- Diseño responsivo con media queries y botón flotante para volver al inicio en pantallas pequeñas.
 
-Adaptabilidad
+## Tecnologías
 
-La interfaz está diseñada para ser totalmente responsiva, utilizando consultas de medios (media queries) para ajustar el diseño en dispositivos con diferentes anchos de pantalla. En dispositivos móviles y tablets:
+- HTML5, CSS3 y JavaScript sin frameworks
+- Font Awesome 6.2 (íconos) y Google Fonts (tipografía Amatic SC), cargados por CDN
 
-Los elementos se reorganizan para ocupar toda la anchura disponible.
-La imagen en la caja de texto de resultado se oculta para optimizar el espacio.
-El botón flotante para desplazarse hacia arriba se posiciona en el lado derecho de la pantalla para un acceso fácil.
+## Estructura del proyecto
 
-Uso
+```text
+.
+|-- index.html     # Estructura de la página
+|-- style.css      # Estilos y diseño responsivo
+|-- main.js        # Lógica de encriptado, validación y copiado
+|-- imagenes/      # Recursos gráficos e ícono
+```
 
-Ingresar Texto: El usuario ingresa el texto que desea encriptar o desencriptar en el área de texto proporcionada.
-Encriptar/Desencriptar: El usuario hace clic en el botón correspondiente para encriptar o desencriptar el texto ingresado.
-Copiar al Portapapeles: El usuario puede copiar el texto resultante al portapapeles para usarlo en otro lugar.
-Desplazarse Hacia Arriba: En dispositivos móviles y tablets, el usuario puede usar el botón flotante para volver al inicio de la página.
+## Cómo ejecutarlo
 
-Consideraciones
+No requiere instalación. Abre `index.html` en el navegador o usa la demo en vivo. Para servirlo localmente:
 
-Seguridad: Aunque el proyecto se centra en la funcionalidad básica de encriptación y desencriptación, no debe considerarse un método seguro para transmitir información confidencial.
-Uso de Librerías: Se hace uso de librerías externas como Font Awesome para íconos y Google Fonts para fuentes, mejorando la estética del proyecto sin necesidad de desarrollar estos recursos desde cero.
+```bash
+git clone https://github.com/AlexanderGarciaJAV/Encriptador_Javier.git
+cd Encriptador_Javier
+python -m http.server 8000
+```
 
-Pagina web
-https://alexandergarciajav.github.io/Encriptador_Javier/
+Luego visita `http://localhost:8000`.
+
+## Ejemplo
+
+```text
+Entrada:  hola mundo
+Salida:   hoberlai mufatndober
+```
+
+## Consideraciones
+
+Es un ejercicio de aprendizaje: la sustitución de vocales no es un método de cifrado seguro y no debe usarse para proteger información sensible.
+
+## Lo que aprendí
+
+- Manipular el DOM y validar entradas con expresiones regulares.
+- Construir una interfaz responsiva con CSS y media queries.
+- Publicar un sitio estático con GitHub Pages.
+
+## Autor
+
+**Javier Alexander García Mariño** - Desarrollador full-stack
+
+- Portafolio: [alexandergarciajav.github.io/CVJavierGarcia](https://alexandergarciajav.github.io/CVJavierGarcia/)
+- LinkedIn: [linkedin.com/in/javieralexandergarcia](https://www.linkedin.com/in/javieralexandergarcia)
+- GitHub: [AlexanderGarciaJAV](https://github.com/AlexanderGarciaJAV)
+- Correo: javiergarcia200418@gmail.com
